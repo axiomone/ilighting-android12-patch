@@ -38,6 +38,10 @@ The script will create a throwaway debug keystore at `~/.android/debug.keystore`
 
 - Android 14 (Pixel 9 Pro)
 
+## Disclaimer
+
+This entire patch — diagnosis, manifest fixes, build pipeline, and repo — was put together in about an hour using [Claude](https://claude.ai) (Anthropic's AI). It works on the hardware listed above, but comes with no warranty. Use at your own risk.
+
 ## Original app
 
 iLighting by OE Platform — last known version 1.7.1, no longer maintained or available on the Play Store.
